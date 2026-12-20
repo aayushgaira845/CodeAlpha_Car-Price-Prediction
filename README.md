@@ -7,7 +7,7 @@ Build a machine-learning regression model to estimate the selling price of a use
 This notebook is designed for the commonly used **Vehicle Dataset from CarDekho** (CSV file named `car data.csv`). Download the dataset from Kaggle:
 https://www.kaggle.com/datasets/nehalbirla/vehicle-dataset-from-cardekho
 
-The `car data.csv` dataset is included in this repository. It is based on the [Vehicle Dataset from CarDekho on Kaggle](https://www.kaggle.com/datasets/nehalbirla/vehicle-dataset-from-cardekho).
+The `car data.csv` dataset (301 rows) is included in this repository. It is based on the [Vehicle Dataset from CarDekho on Kaggle](https://www.kaggle.com/datasets/nehalbirla/vehicle-dataset-from-cardekho).
 
 Expected target column: `Selling_Price`. The standard dataset also includes fields such as `Year`, `Present_Price`, `Kms_Driven`, `Fuel_Type`, `Seller_Type`, `Transmission` and `Owner`.
 
@@ -27,7 +27,7 @@ python -m pip install -r requirements.txt
 jupyter notebook Car_Price_Prediction.ipynb
 ```
 
-Run every cell; the CSV is already included in this repository. The notebook creates a `Car_Age` feature from `Year` and trains/evaluates the model. The notebook prints the actual evaluation metrics for your dataset and split. No performance score is claimed before execution.
+Run every cell. The notebook first looks for `car data.csv` in the same folder; if it is not there, it loads the CSV directly from this GitHub repository. The notebook creates a `Car_Age` feature from `Year`, trains/evaluates the model and prints MAE, RMSE and R-squared. The metrics are generated when you run the notebook.
 
 ## Libraries
 Python, pandas, NumPy, Matplotlib, Seaborn and scikit-learn.
