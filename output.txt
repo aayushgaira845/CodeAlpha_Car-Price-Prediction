@@ -1,0 +1,29 @@
+CAR PRICE PREDICTION — MODEL OUTPUT
+CodeAlpha Data Science Internship
+
+Execution status: SUCCESS
+Dataset: car data.csv
+Original dataset shape: 301 rows × 9 columns
+Duplicate rows detected and removed: 2
+Missing values detected: 0
+
+MODEL
+Algorithm: Random Forest Regressor
+Number of trees: 200
+Train/test split: 80% training, 20% testing
+Random state: 42
+
+TEST SET EVALUATION
+Mean Absolute Error (MAE): 1.539
+Root Mean Squared Error (RMSE): 3.740
+R-squared (R²): 0.457
+
+SAMPLE PREDICTION
+Predicted selling price: 9.47
+Actual selling price:    8.99
+
+NOTES
+- The notebook completed successfully using the repository dataset.
+- Price values are reported in the same units as the dataset's Selling_Price column.
+- The R² score indicates moderate explanatory performance on this test split; results should not be described as highly accurate.
+- See Car_Price_Prediction.ipynb for the full code, data exploration, charts, model training, and evaluation.
